@@ -58,6 +58,6 @@ Derrota: O Labubu captura a criança ou o medo a domina completamente, encerrand
 ### Equipe -
          Marlon Reis - 409699
          Victor Manoel - 409812
-         Erick Fernandes - 409865
+         Erick Fernandes - 409670
 ### Tecnologia
 Unity
